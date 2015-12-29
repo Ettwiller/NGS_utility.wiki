@@ -1,0 +1,16 @@
+Welcome to the NGS_utility wiki!
+
+## installing bioperl when we don't have cpam 
+
+<code>
+curl -L http://cpanmin.us | perl - App::cpanminus
+ ~/perl5/bin/cpanm --local-lib=~/perl5 local::lib && eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+<\code>
+ In order to make this permanent edit ~/.bash_profile and add the following line:
+<code>
+eval $(perl -I ~/perl5/lib/perl5/ -Mlocal::lib)
+<\code>
+then run 
+<code>
+cpanm Bio::SeqIO
+<\code>
